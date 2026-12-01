@@ -30,6 +30,14 @@
     // data so the detail page can open the notice without fetching anything.
     var FALLBACK_NOTICES = [
         {
+            "id": "notice-052210ab46",
+            "title": "Regarding Commencement of Classes",
+            "content": "1st, 3rd, and 5th Semesters will commence from 2083/08/21 onwards",
+            "date": "2083/08/15",
+            "badge": "⭐ Important",
+            "file": "notices/Regarding Commencement of Classes_1st_3rd_5th_semesters_beafc927.png"
+        },
+        {
             "id": "notice-e19acab2de",
             "title": "CTEVT Final Exam Center - 2083 ( I/II and II/II)",
             "content": "सानोठिमी, भक्तपुरको डिप्लोमा/प्रमाणपत्र तहको नियमित/आंशिक परीक्षा २०८३ को परीक्षा केन्द्र कायम गरिएको सम्वन्धी अत्यन्त जरुरी सूचना (सूचना प्रकाशित मितिः २०८३।०७।२० गते)",
@@ -44,14 +52,6 @@
             "date": "2083/06/12",
             "badge": "⭐ Important",
             "file": "notices/New Doc 09-28-2026 1134_2_3b77bc6f.jpg"
-        },
-        {
-            "id": "notice-923ce8ee70",
-            "title": "Practical Routine - CTEVT - 4th Sem",
-            "content": "CTEVT Final Practical Examination (II/II) - 4th Sem - 2083 starts from 2083/06/11 Till 2083/06/15",
-            "date": "2083/06/09",
-            "badge": "⭐ Important",
-            "file": "notices/IMG-20260927-WA0001_c7e26570.jpg"
         }
     ];
 
